@@ -8,23 +8,16 @@ import { Platform } from 'react-native';
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
-export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
-  },
+export const COLOR = {
+  bg: "#0B0F18",
+  surface: "#0B0F18",
+  card: "#0B0F18",
+  text: "#E6EDF7",
+  border: "#1a1a1aff",
+  dim: "#A7B1C2",
+  primary: "#28FA3E",
+  accent: "#28FA3E", 
+  red: "#EF4444",
 };
 
 export const Fonts = Platform.select({
